@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping List</title>
+  <link rel="stylesheet" href="shopping-list.css" />
+</head>
+<body>
+  <div class="app shopping-app">
+    <h1>Shopping List</h1>
+    <p id="remaining-count" class="remaining-count">0 items remaining</p>
+
+    <div class="add-form">
+      <input type="text" id="item-name" placeholder="Item name" />
+      <input type="number" id="item-qty" value="1" min="1" />
+      <button type="button" id="add-btn" class="add-btn">Add Item</button>
+    </div>
+    <p id="error-msg" class="error-msg"></p>
+
+    <ul id="item-list" class="item-list"></ul>
+  </div>
+  <script src="shopping-list.js"></script>
+</body>
+</html>
